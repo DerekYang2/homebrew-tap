@@ -1,28 +1,28 @@
 class FluentdlCli < Formula
   desc "Music service and audio tools CLI for search, track matching, and playlists"
   homepage "https://github.com/DerekYang2/FluentDL"
-  version "0.1.1"
+  version "0.2.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/DerekYang2/FluentDL/releases/download/cli-v0.1.1/fluentdl-cli-0.1.1-osx-arm64.tar.gz"
-      sha256 "5303844836322297e3abf77039c5e941ceace66d043520bb73149925bf96740f"
+      url "https://github.com/DerekYang2/FluentDL/releases/download/cli-v0.2.0/fluentdl-cli-0.2.0-osx-arm64.tar.gz"
+      sha256 "23eda04c1661c987a62b757383f182b3411b5cdc94b014f35c01a078e426b12f"
     end
     on_intel do
-      url "https://github.com/DerekYang2/FluentDL/releases/download/cli-v0.1.1/fluentdl-cli-0.1.1-osx-x64.tar.gz"
-      sha256 "8aec3f1262921e10f892e79a6958cf04e4df5a2673efd0996cfc8b6ecc69e1b5"
+      url "https://github.com/DerekYang2/FluentDL/releases/download/cli-v0.2.0/fluentdl-cli-0.2.0-osx-x64.tar.gz"
+      sha256 "8605b8dc2f3c258acd21107a7c5627da1acee67d611a343533af533154ca727b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/DerekYang2/FluentDL/releases/download/cli-v0.1.1/fluentdl-cli-0.1.1-linux-arm64.tar.gz"
-      sha256 "9c47913997c036a55c0bf6fee9f4b9a68cef442eb567a92a9092965a642764a4"
+      url "https://github.com/DerekYang2/FluentDL/releases/download/cli-v0.2.0/fluentdl-cli-0.2.0-linux-arm64.tar.gz"
+      sha256 "6f823b4f4120909c05185060b5fd7428e8a554e8c74fde88b7b553262b3f7fcf"
     end
     on_intel do
-      url "https://github.com/DerekYang2/FluentDL/releases/download/cli-v0.1.1/fluentdl-cli-0.1.1-linux-x64.tar.gz"
-      sha256 "7575071114117d9e9114e891889a9eb677314d61800955a42b8730ac0b9901d7"
+      url "https://github.com/DerekYang2/FluentDL/releases/download/cli-v0.2.0/fluentdl-cli-0.2.0-linux-x64.tar.gz"
+      sha256 "354f8aad002ef4491ad4900b3ab72ae86bdec548270f41a2e9179d5c079f7dc1"
     end
   end
 
